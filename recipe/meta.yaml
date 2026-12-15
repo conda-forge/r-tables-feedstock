@@ -3,7 +3,7 @@
 
 package:
   name: r-tables
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8b968fc1db544a9276c5097cfa84d127ded1806ecebb6702f917b2b8c53ecddc
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
